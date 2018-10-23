@@ -1,1 +1,1 @@
-Welcome to the crawldaddy wiki!
+See the latest benchmarks.
